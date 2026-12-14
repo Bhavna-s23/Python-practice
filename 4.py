@@ -1,14 +1,5 @@
-# 4. Write a python program to print the contents of a directory using the os module. Search online for the function which does that.
-
-
-import os
-
-# Specify the directory path
-path = "."
-
-# Print the contents of the directory
-contents = os.listdir(path)
-
-print("Contents of the directory:")
-for item in contents:
-    print(item)
+#4. Use comparison operator to find out whether ‘aʼ given variable is greater than ‘bʼ or not. Take a = 34 and b = 80
+a = int(input("enter no. 1:"))
+b = int(input("enter no. 2:"))
+t = a>b
+print("a is greater then b :",t)

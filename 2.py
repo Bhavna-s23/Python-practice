@@ -1,2 +1,4 @@
-# 2 . Use REPL and print the table of 5 using it.
-print("5*1=5")
+#2. Write a python program to find remainder when a number is divided by z.
+a = 44
+b = 5
+print("the remainder when a is divided by b is:", a%b)
